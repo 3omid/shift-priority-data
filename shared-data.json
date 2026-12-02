@@ -1,7 +1,7 @@
 {
   "format": "shift-priority-shared",
   "version": 1,
-  "updatedAt": 1796226726662,
+  "updatedAt": 1796249139486,
   "shiftServiceTypes": {
     "4@RH": "MOR",
     "3@NMK": "OR",
@@ -37,7 +37,7 @@
     "PRO8BMRG@MRG": "OR"
   },
   "features": {
-    "holidayBoard": false,
+    "holidayBoard": "admin",
     "seniority": true
   }
 }
